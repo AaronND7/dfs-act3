@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1770592821850",
+    "username": "usuario1",
+    "password": "$2b$10$oY2ANINB/JDxDFYf0ukYZO7v5O1JOYzaDyL1oClpVJUD5hihaN7ay"
+  },
+  {
+    "id": "1770609108891",
+    "username": "testuser",
+    "password": "$2b$10$pzkPgz8F6MR2y90ljHHfguO3aCOFjlMYf32MIsVh9xFgEypriTuEy"
+  },
+  {
+    "id": "1770609510747",
+    "username": "nuevouser",
+    "password": "$2b$10$MJx3xZnvcoeUweFK73.wEOqq2Ju7Wu6hBvyYSvs4mL4Agil1PZnsS"
+  },
+  {
+    "id": "1770610083599",
+    "username": "Aaron Navarro",
+    "password": "$2b$10$6y6TvE/3UCLsormTgz86fO2g0rnSuGC8/CjGY0/AfZn166UTYyvpi"
+  },
+  {
+    "id": "1770610599208",
+    "username": "Aaron Navarro Diaz",
+    "password": "$2b$10$Z0W2xUtwbEoDvhGXXG9zd.41gtRY3ByN7e3crCR13vr0PbPPj0LkO"
+  },
+  {
+    "id": "1770610673501",
+    "username": "Ricardo Martinez",
+    "password": "$2b$10$Sv9AYQ09qWlw4o6YaW69tutTy4fqN4g30f542W3f9kNpTLMuNtuKe"
+  }
+]
